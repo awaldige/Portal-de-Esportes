@@ -1,168 +1,727 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portal de Esportes</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portal de Esportes | Notícias, modalidades e competições</title>
+
+    <meta name="description" content="Explore o Portal de Esportes: futebol, basquete, vôlei, tênis, natação, atletismo, ciclismo, lutas e muito mais em uma experiência esportiva demonstrativa.">
+    <meta name="theme-color" content="#071426">
+    <meta name="author" content="AW TECHNOLOGY">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <header>
-      <img src="portal de esportes aw.png" alt="Logo Portal de Esportes" class="logo">
-    <h1>Portal de Esportes</h1>
-    <nav>
-      <ul>
-        <li><a href="#home">Início</a></li>
-        <li><a href="#sports">Esportes</a></li>
-        <li><a href="#news">Notícias</a></li>
-        <li><a href="#contact">Contato</a></li>
-      </ul>
-    </nav>
-    <button id="toggleTheme">🌙 Modo Escuro</button>
 
-  </header>
+    <div class="site-wrapper">
 
-  <main>
-    <section id="home">
-      <h2>Bem-vindo ao Portal de Esportes!</h2>
-      <p>Acompanhe as últimas notícias e eventos do mundo dos esportes.</p>
-    </section>
+        <!-- CABEÇALHO -->
+        <header class="site-header">
+            <div class="container header-content">
 
-    <section id="sports">
-      <h2>Esportes em Destaque</h2>
-      <ul>
-        <li>Futebol</li>
-        <li>Basquete</li>
-        <li>Tênis</li>
-        <li>Natação</li>
-        <li>Ciclismo</li>
-        <li>Automobilismo</li>
-        <li>Vôlei</li>               
-      </ul>
+                <a href="#home" class="brand" aria-label="Portal de Esportes - Início">
+                    <img src="img/portal de esportes aw.png" alt="Logo do Portal de Esportes">
+                    <span>
+                        <strong>PORTAL DE</strong>
+                        <strong>ESPORTES<span class="brand-dot">.</span></strong>
+                    </span>
+                </a>
 
-      <div class="sports-gallery">
-        <img src="futebol.jpg" alt="Jogo de Futebol">
-        <img src="basquete.jpg" alt="Partida de Basquete">
-        <img src="tenis.jpg" alt="Jogador de Tênis">
-        <img src="natacao.jpg" alt="Nadador em Ação">
-        <img src="ciclismo.jpg" alt="Ciclista em Competição">
-        <img src="automobilismo.jpg" alt="Carro de Corrida">
-        <img src="volei.jpg" alt="Jogo de Vôlei">
-      </div>
-    </section>
+                <button class="menu-toggle" id="menuToggle"
+                    type="button"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
 
-    <section id="news">
-      <h2>Últimas Notícias</h2>
-      <article>
-        <h3>Notícias em destaque</h3>
-        <p>Lucas e Calleri comandam goleada histórica: São Paulo faz 5 a 1 no Corinthians!</p>
-        <p>Palmeiras e Flamengo ficam no 1 X 1 em jogo disputado pela terceira rodada do campeonato.</p>
-        <p>Lewis Hamilton domina a corrida em Silverstone e vence de ponta a ponta na Fórmula 1.</p>
-        <p>Brasil vence Argentina por 3x0 em amistoso preparatório para a Copa do Mundo.</p>
-        <p>Com grande atuação, Chicago Bulls supera o Boston Celtics por 119 a 98 na temporada regular da NBA.</p>
-        <p>Hoje é dia de decisão! Federer e Djokovic se enfrentam na final do US Open.</p> 
-      </article>
+                <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+                    <a href="#home" class="active">Início</a>
+                    <a href="#news">Notícias</a>
+                    <a href="#sports">Modalidades</a>
+                    <a href="#agenda">Agenda</a>
+                    <a href="#videos">Vídeos</a>
+                    <a href="#contact">Contato</a>
+                </nav>
 
-      <article class="agenda">
-        <h3>Agenda de Eventos Esportivos ao Vivo</h3>
-        <ul class="eventos">
-          <li>
-            <strong>Futebol - Brasileirão</strong><br>
-            <span>São Paulo x Palmeiras - 12/05 às 16h</span><br>
-            <em>Transmissão: Globo e Premiere</em>
-          </li>
-          <li>
-            <strong>NBA - Temporada Regular</strong><br>
-            <span>Chicago Bulls x Miami Heat - 12/05 às 21h</span><br>
-            <em>Transmissão: ESPN</em>
-          </li>
-          <li>
-            <strong>Fórmula 1 - GP de Mônaco</strong><br>
-            <span>Corrida - 13/05 às 10h</span><br>
-            <em>Transmissão: Band e F1 TV</em>
-          </li>
-          <li>
-            <strong>Vôlei - Superliga</strong><br>
-            <span>Ferroviário x Minas - 13/05 às 19h</span><br>
-            <em>Transmissão: SporTV</em>
-          </li>
-          <li>
-            <strong>Tênis - Roland Garros</strong><br>
-            <span>Final Masculina - 13/05 às 15h</span><br>
-            <em>Transmissão: ESPN</em>
-          </li>
-        </ul>
-      </article>
+                <div class="header-actions">
+                    <button class="theme-toggle" id="toggleTheme"
+                        type="button"
+                        aria-label="Alternar tema">
+                        ☀️
+                    </button>
+                </div>
 
-      <section class="video-destaque">
-  <h3>Destaques em Vídeo</h3>
-  <div class="videos-wrapper">
-    <div class="video-container">
-      <iframe 
-        src="https://www.youtube.com/embed/S78AqV0bca0" 
-        title="Vídeo 1"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-      </iframe>
+            </div>
+        </header>
+
+        <main>
+
+
+            <!-- PAINEL EDITORIAL PRINCIPAL -->
+            <section class="editorial-section" id="home">
+                <div class="container">
+
+                    <div class="editorial-topline">
+                        <div class="editorial-label">
+                            <span class="editorial-dot"></span>
+                            PORTAL DE ESPORTES
+                        </div>
+                        <span class="editorial-edition">EDIÇÃO DEMONSTRATIVA</span>
+                    </div>
+
+                    <div class="editorial-layout">
+
+                        <!-- COLUNA ESQUERDA: CONFRONTOS -->
+                        <aside class="editorial-sidebar editorial-fixtures">
+                            <div class="editorial-heading">
+                                <span>AGENDA ESPORTIVA</span>
+                                <h2>PRÓXIMOS <strong>CONFRONTOS</strong></h2>
+                            </div>
+
+                            <div class="fixture-card">
+                                <span class="fixture-category">FUTEBOL</span>
+                                <div class="fixture-teams">
+                                    <strong>TIME A</strong>
+                                    <span>VS</span>
+                                    <strong>TIME B</strong>
+                                </div>
+                                <span class="fixture-info">Confronto ilustrativo</span>
+                            </div>
+
+                            <div class="fixture-card">
+                                <span class="fixture-category">BASQUETE</span>
+                                <div class="fixture-teams">
+                                    <strong>TIME C</strong>
+                                    <span>VS</span>
+                                    <strong>TIME D</strong>
+                                </div>
+                                <span class="fixture-info">Confronto ilustrativo</span>
+                            </div>
+
+                            <div class="fixture-card">
+                                <span class="fixture-category">VÔLEI</span>
+                                <div class="fixture-teams">
+                                    <strong>TIME E</strong>
+                                    <span>VS</span>
+                                    <strong>TIME F</strong>
+                                </div>
+                                <span class="fixture-info">Confronto ilustrativo</span>
+                            </div>
+
+                            <a href="#agenda" class="editorial-more">
+                                EXPLORAR AGENDA <span>→</span>
+                            </a>
+                        </aside>
+
+                        <!-- CENTRO: DESTAQUE PRINCIPAL -->
+                        <article class="editorial-main">
+                            <div class="editorial-main-image">
+                                <img src="img/futebol.jpg"
+                                    alt="Imagem ilustrativa de futebol">
+                                <span class="editorial-image-tag">DESTAQUE</span>
+                            </div>
+
+                            <div class="editorial-main-content">
+                                <span class="editorial-category">UNIVERSO ESPORTIVO</span>
+
+                                <h1>
+                                    A PAIXÃO PELO ESPORTE
+                                    <span>COMEÇA AQUI.</span>
+                                </h1>
+
+                                <p>
+                                    Um espaço dedicado às modalidades, competições,
+                                    histórias e grandes momentos do universo esportivo.
+                                </p>
+
+                                <a href="#news" class="editorial-button">
+                                    EXPLORAR DESTAQUES <span>→</span>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- DIREITA: DESTAQUES -->
+                        <aside class="editorial-sidebar editorial-highlights">
+                            <div class="editorial-heading">
+                                <span>EM DESTAQUE</span>
+                                <h2>OUTROS <strong>ESPORTES</strong></h2>
+                            </div>
+
+                            <a href="#sports" class="editorial-highlight-card">
+                                <img src="img/basquete.jpg" alt="Basquete" loading="lazy">
+                                <div>
+                                    <span>BASQUETE</span>
+                                    <strong>Estratégia, técnica e emoção nas quadras</strong>
+                                </div>
+                            </a>
+
+                            <a href="#sports" class="editorial-highlight-card">
+                                <img src="img/automobilismo.jpg" alt="Automobilismo" loading="lazy">
+                                <div>
+                                    <span>AUTOMOBILISMO</span>
+                                    <strong>Velocidade e tecnologia nas pistas</strong>
+                                </div>
+                            </a>
+
+                            <a href="#sports" class="editorial-highlight-card">
+                                <img src="img/tenis.jpg" alt="Tênis" loading="lazy">
+                                <div>
+                                    <span>TÊNIS</span>
+                                    <strong>Precisão e competitividade em cada partida</strong>
+                                </div>
+                            </a>
+
+                            <a href="#sports" class="editorial-more">
+                                TODAS AS MODALIDADES <span>→</span>
+                            </a>
+                        </aside>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- FAIXA DE MODALIDADES -->
+            <section class="sports-strip" aria-label="Modalidades esportivas">
+                <div class="container sports-strip-content">
+                    <span>FUTEBOL</span>
+                    <span>BASQUETE</span>
+                    <span>VÔLEI</span>
+                    <span>TÊNIS</span>
+                    <span>NATAÇÃO</span>
+                    <span>ATLETISMO</span>
+                    <span>SURFE</span>
+                    <span>JUDÔ</span>
+                    <span>AUTOMOBILISMO</span>
+                </div>
+            </section>
+
+
+            <!-- NOTÍCIAS E DESTAQUES -->
+            <section class="content-section news-section" id="news">
+                <div class="container">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-label">CENTRAL DE CONTEÚDO</span>
+                            <h2>DESTAQUES <span>ESPORTIVOS</span></h2>
+                            <p>Histórias, curiosidades e diferentes perspectivas do universo esportivo.</p>
+                        </div>
+
+                        <span class="section-number">01 / NOTÍCIAS</span>
+                    </div>
+
+                    <div class="news-grid">
+
+                        <!-- NOTÍCIA PRINCIPAL -->
+                      <article class="news-card news-card-featured"
+                      onclick="window.location.href='noticia.html?id=futebol'"
+                      role="link" tabindex="0"
+                      aria-label="Ler notícia sobre futebol">
+                            <div class="news-card-image">
+                                <img src="img/futebol.jpg"
+                                    alt="Imagem ilustrativa de futebol"
+                                    loading="lazy">
+                                <span class="category-tag">FUTEBOL</span>
+                            </div>
+
+                            <div class="news-card-content">
+                                <span class="content-type">MATÉRIA EM DESTAQUE</span>
+
+                                <h3>Futebol: a paixão que conecta milhões de torcedores</h3>
+
+                                <p>
+                                    Muito além das quatro linhas, o futebol reúne histórias,
+                                    rivalidades, emoção e uma legião de apaixonados pelo esporte.
+                                </p>
+
+                                <div class="news-card-footer">
+                                    <span>CONTEÚDO DEMONSTRATIVO</span>
+                                    <span class="read-more">VER DESTAQUE <span>→</span></span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- NOTÍCIA SECUNDÁRIA 1 -->
+                        <article class="news-card news-card-secondary"
+                        onclick="window.location.href='noticia.html?id=basquete'"
+                        role="link" tabindex="0"
+                        aria-label="Ler notícia sobre basquete">
+                            <div class="news-card-image">
+                                <img src="img/basquete.jpg"
+                                    alt="Imagem ilustrativa de basquete"
+                                    loading="lazy">
+                                <span class="category-tag">BASQUETE</span>
+                            </div>
+
+                            <div class="news-card-content">
+                                <span class="content-type">UNIVERSO DAS QUADRAS</span>
+
+                                <h3>Basquete: velocidade, estratégia e grandes jogadas</h3>
+
+                                <p>
+                                    Conheça os elementos que tornam o basquete uma
+                                    modalidade dinâmica e emocionante.
+                                </p>
+
+                                <div class="news-card-footer">
+                                    <span>CONTEÚDO DEMONSTRATIVO</span>
+                                    <span class="read-more">SAIBA MAIS <span>→</span></span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- NOTÍCIA SECUNDÁRIA 2 -->
+                        <article class="news-card news-card-secondary"
+                        onclick="window.location.href='noticia.html?id=automobilismo'"
+                        role="link" tabindex="0"
+                         aria-label="Ler notícia sobre automobilismo">
+                            <div class="news-card-image">
+                                <img src="img/automobilismo.jpg"
+                                    alt="Imagem ilustrativa de automobilismo"
+                                    loading="lazy">
+                                <span class="category-tag">AUTOMOBILISMO</span>
+                            </div>
+
+                            <div class="news-card-content">
+                                <span class="content-type">MUNDO DAS PISTAS</span>
+
+                                <h3>Automobilismo: tecnologia e precisão em alta velocidade</h3>
+
+                                <p>
+                                    Engenharia, desempenho e habilidade fazem parte
+                                    do universo das competições sobre rodas.
+                                </p>
+
+                                <div class="news-card-footer">
+                                    <span>CONTEÚDO DEMONSTRATIVO</span>
+                                    <span class="read-more">SAIBA MAIS <span>→</span></span>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- MODALIDADES -->
+            <section class="content-section sports-section" id="sports">
+                <div class="container">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-label">EXPLORE O ESPORTE</span>
+                            <h2>ESCOLHA SUA <span>MODALIDADE</span></h2>
+                            <p>Explore 23 modalidades distribuídas em cinco categorias esportivas.</p>
+                        </div>
+                        <span class="section-number">02 / ESPORTES</span>
+                    </div>
+
+                    <!-- FILTROS -->
+                    <div class="sports-filter" role="group" aria-label="Filtrar modalidades">
+                        <button class="filter-btn active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+                        <button class="filter-btn" type="button" data-filter="coletivos" aria-pressed="false">Coletivos</button>
+                        <button class="filter-btn" type="button" data-filter="individuais" aria-pressed="false">Individuais</button>
+                        <button class="filter-btn" type="button" data-filter="aquaticos" aria-pressed="false">Aquáticos</button>
+                        <button class="filter-btn" type="button" data-filter="velocidade" aria-pressed="false">Velocidade</button>
+                        <button class="filter-btn" type="button" data-filter="lutas" aria-pressed="false">Lutas</button>
+                    </div>
+
+                    <!-- GRADE DE MODALIDADES -->
+                    <div class="sports-grid">
+
+                        <!-- COLETIVOS: 01 A 06 -->
+
+                        <article class="sport-card esporte" data-category="coletivos">
+                            <img src="img/futebol.jpg" alt="Futebol" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>01</span>
+                                <h3>FUTEBOL</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="coletivos">
+                            <img src="img/basquete.jpg" alt="Basquete" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>02</span>
+                                <h3>BASQUETE</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="coletivos">
+                            <img src="img/volei.jpg" alt="Vôlei" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>03</span>
+                                <h3>VÔLEI</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="coletivos">
+                            <img src="img/futsal.jpg" alt="Futsal" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>04</span>
+                                <h3>FUTSAL</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="coletivos">
+                            <img src="img/handebol.jpg" alt="Handebol" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>05</span>
+                                <h3>HANDEBOL</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="coletivos">
+                            <img src="img/rugby.jpg" alt="Rugby" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>06</span>
+                                <h3>RUGBY</h3>
+                            </div>
+                        </article>
+
+                        <!-- INDIVIDUAIS: 07 A 11 -->
+
+                        <article class="sport-card esporte" data-category="individuais">
+                            <img src="img/tenis.jpg" alt="Tênis" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>07</span>
+                                <h3>TÊNIS</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="individuais">
+                            <img src="img/atletismo.jpg" alt="Atletismo" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>08</span>
+                                <h3>ATLETISMO</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="individuais">
+                            <img src="img/ginastica.jpg" alt="Ginástica" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>09</span>
+                                <h3>GINÁSTICA</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="individuais">
+                            <img src="img/golfe.jpg" alt="Golfe" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>10</span>
+                                <h3>GOLFE</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="individuais">
+                            <img src="img/badminton.jpg" alt="Badminton" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>11</span>
+                                <h3>BADMINTON</h3>
+                            </div>
+                        </article>
+
+                        <!-- AQUÁTICOS: 12 A 15 -->
+
+                        <article class="sport-card esporte" data-category="aquaticos">
+                            <img src="img/natacao.jpg" alt="Natação" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>12</span>
+                                <h3>NATAÇÃO</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="aquaticos">
+                            <img src="img/surfe.jpg" alt="Surfe" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>13</span>
+                                <h3>SURFE</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="aquaticos">
+                            <img src="img/remo.jpg" alt="Remo" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>14</span>
+                                <h3>REMO</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="aquaticos">
+                            <img src="img/canoagem.jpg" alt="Canoagem" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>15</span>
+                                <h3>CANOAGEM</h3>
+                            </div>
+                        </article>
+
+                        <!-- VELOCIDADE: 16 A 19 -->
+
+                        <article class="sport-card esporte" data-category="velocidade">
+                            <img src="img/ciclismo.jpg" alt="Ciclismo" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>16</span>
+                                <h3>CICLISMO</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="velocidade">
+                            <img src="img/automobilismo.jpg" alt="Automobilismo" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>17</span>
+                                <h3>AUTOMOBILISMO</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="velocidade">
+                            <img src="img/motociclismo.jpg" alt="Motociclismo" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>18</span>
+                                <h3>MOTOCICLISMO</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="velocidade">
+                            <img src="img/skate.jpg" alt="Skate" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>19</span>
+                                <h3>SKATE</h3>
+                            </div>
+                        </article>
+
+                        <!-- LUTAS: 20 A 23 -->
+
+                        <article class="sport-card esporte" data-category="lutas">
+                            <img src="img/judo.jpg" alt="Judô" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>20</span>
+                                <h3>JUDÔ</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="lutas">
+                            <img src="img/boxe.jpg" alt="Boxe" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>21</span>
+                                <h3>BOXE</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="lutas">
+                            <img src="img/karate.jpg" alt="Karatê" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>22</span>
+                                <h3>KARATÊ</h3>
+                            </div>
+                        </article>
+
+                        <article class="sport-card esporte" data-category="lutas">
+                            <img src="img/taekwondo.jpg" alt="Taekwondo" loading="lazy">
+                            <div class="sport-card-overlay">
+                                <span>23</span>
+                                <h3>TAEKWONDO</h3>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- AGENDA -->
+            <section class="content-section agenda-section" id="agenda">
+                <div class="container">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-label">PROGRAME-SE</span>
+                            <h2>AGENDA <span>ESPORTIVA</span></h2>
+                            <p>Área demonstrativa de programação de eventos.</p>
+                        </div>
+                        <span class="section-number">03 / AGENDA</span>
+                    </div>
+
+                    <div class="agenda-notice">
+                        <span aria-hidden="true">ℹ</span>
+                        Programação ilustrativa. Datas, horários e transmissões
+                        não representam eventos confirmados.
+                    </div>
+
+                    <div class="agenda-list">
+
+                        <article class="agenda-card">
+                            <div class="agenda-icon" aria-hidden="true">⚽</div>
+                            <div class="agenda-info">
+                                <span>FUTEBOL</span>
+                                <h3>Campeonatos nacionais e internacionais</h3>
+                                <p>Espaço para partidas, rodadas e competições.</p>
+                            </div>
+                            <span class="agenda-status">DEMONSTRAÇÃO</span>
+                        </article>
+
+                        <article class="agenda-card">
+                            <div class="agenda-icon" aria-hidden="true">🏀</div>
+                            <div class="agenda-info">
+                                <span>BASQUETE</span>
+                                <h3>Ligas e competições de basquete</h3>
+                                <p>Espaço para calendário e programação.</p>
+                            </div>
+                            <span class="agenda-status">DEMONSTRAÇÃO</span>
+                        </article>
+
+                        <article class="agenda-card">
+                            <div class="agenda-icon" aria-hidden="true">🏎️</div>
+                            <div class="agenda-info">
+                                <span>AUTOMOBILISMO</span>
+                                <h3>Grandes eventos do automobilismo</h3>
+                                <p>Espaço para corridas e classificações.</p>
+                            </div>
+                            <span class="agenda-status">DEMONSTRAÇÃO</span>
+                        </article>
+
+                        <article class="agenda-card">
+                            <div class="agenda-icon" aria-hidden="true">🏐</div>
+                            <div class="agenda-info">
+                                <span>VÔLEI</span>
+                                <h3>Competições nacionais de vôlei</h3>
+                                <p>Espaço para jogos e torneios.</p>
+                            </div>
+                            <span class="agenda-status">DEMONSTRAÇÃO</span>
+                        </article>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- VÍDEOS -->
+            <section class="content-section videos-section" id="videos">
+                <div class="container">
+
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-label">IMAGENS E MOVIMENTO</span>
+                            <h2>DESTAQUES EM <span>VÍDEO</span></h2>
+                            <p>Seleção demonstrativa de conteúdo audiovisual esportivo.</p>
+                        </div>
+                        <span class="section-number">04 / VÍDEOS</span>
+                    </div>
+
+                    <div class="videos-wrapper">
+
+                        <div class="video-container">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/S78AqV0bca0"
+                                title="Vídeo esportivo de destaque 1"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+
+                        <div class="video-container">
+                            <iframe
+                                src="https://www.youtube.com/embed/GDOu9ZU-vgE?si=s8sYApRyXY2DKBBd"
+                                title="Vídeo esportivo de destaque 2"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+
+                        <div class="video-container">
+                            <iframe
+                                src="https://www.youtube.com/embed/KwwUUXz-A3w?si=3NpF_K_kjN3TpfTo"
+                                title="Vídeo esportivo de destaque 3"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- CONTATO -->
+            <section class="content-section contact-section" id="contact">
+                <div class="container contact-container">
+
+                    <div class="contact-info">
+                        <span class="section-label">FALE CONOSCO</span>
+                        <h2>O ESPORTE NOS <span>CONECTA.</span></h2>
+                        <p>
+                            Este espaço demonstra uma interface de contato.
+                            A integração para envio de mensagens poderá ser
+                            implementada em uma etapa futura.
+                        </p>
+                        <span class="contact-signature">PORTAL DE ESPORTES</span>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name"
+                            autocomplete="name"
+                            placeholder="Seu nome" required>
+
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email"
+                            autocomplete="email"
+                            placeholder="seu@email.com" required>
+
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Escreva sua mensagem..." required></textarea>
+
+                        <button type="submit" class="btn-primary">
+                            ENVIAR MENSAGEM →
+                        </button>
+
+                        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+                    </form>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- RODAPÉ -->
+        <footer class="site-footer">
+            <div class="container footer-content">
+
+                <a href="#home" class="footer-brand">
+                    PORTAL DE ESPORTES<span>.</span>
+                </a>
+
+                <p>
+                    Projeto demonstrativo desenvolvido por
+                    <strong>AW TECHNOLOGY</strong>.
+                </p>
+
+                <div class="footer-bottom">
+                    <span>© <span id="currentYear">2026</span> Portal de Esportes.</span>
+                    <a href="#home">VOLTAR AO TOPO ↑</a>
+                </div>
+
+            </div>
+        </footer>
+
     </div>
-    <div class="video-container">
-      <iframe 
-        src="https://www.youtube.com/embed/P6lI38NpnAo" 
-        title="Vídeo 2"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-      </iframe>
-    </div>
-    <div class="video-container">
-      <iframe 
-        src="https://www.youtube.com/embed/8qT7Wli7j8U" 
-        title="Vídeo 3"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-      </iframe>
-    </div>
-  </div>
-</section>
-                   
 
-   <section id="contact">
-  <h2>Contato</h2>
-  <form action="#" method="post">
-    <label for="name">Nome:</label>
-    <input type="text" id="name" name="name" required>
+    <script src="script.js" defer></script>
 
-    <label for="email">Email:</label>
-    <input type="email" id="email" name="email" required>
-
-    <label for="message">Mensagem:</label>
-    <textarea id="message" name="message" rows="5" required></textarea>
-
-    <input type="submit" value="Enviar">
-  </form>
-</section>
-
-  </main>
-
-  <footer>
-    &copy; 2025 Portal de Esportes. Todos os direitos reservados.
-  </footer>
-  <script src="script.js"></script>
 </body>
 </html>
-
-</html>
-
-
-
-
-
-
-
-
-
-
-
-

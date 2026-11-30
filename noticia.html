@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notícia | Portal de Esportes</title>
+
+    <meta name="description" content="Conteúdo esportivo demonstrativo do Portal de Esportes.">
+    <meta name="theme-color" content="#071426">
+    <meta name="author" content="AW TECHNOLOGY">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="noticia.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="site-wrapper">
+
+        <header class="site-header">
+            <div class="container header-content">
+
+                <a href="index.html#home" class="brand" aria-label="Portal de Esportes - Início">
+                    <img src="img/portal de esportes aw.png" alt="Logo do Portal de Esportes">
+                    <span>
+                        <strong>PORTAL DE</strong>
+                        <strong>ESPORTES<span class="brand-dot">.</span></strong>
+                    </span>
+                </a>
+
+                <nav class="main-nav noticia-nav" aria-label="Navegação principal">
+                    <a href="index.html#home">Início</a>
+                    <a href="index.html#news" class="active">Notícias</a>
+                    <a href="index.html#sports">Modalidades</a>
+                    <a href="index.html#agenda">Agenda</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="theme-toggle" id="toggleTheme"
+                        type="button"
+                        aria-label="Alternar tema">
+                        ☀️
+                    </button>
+                </div>
+
+            </div>
+        </header>
+
+        <main class="article-page">
+
+            <div class="container">
+
+                <a href="index.html#news" class="article-back">
+                    ← VOLTAR PARA NOTÍCIAS
+                </a>
+
+                <article class="article-content" id="articleContent">
+
+                    <div class="article-heading">
+                        <span class="article-category" id="articleCategory">
+                            ESPORTES
+                        </span>
+
+                        <span class="article-demo-label">
+                            CONTEÚDO DEMONSTRATIVO
+                        </span>
+
+                        <h1 id="articleTitle">
+                            Carregando notícia...
+                        </h1>
+
+                        <p class="article-intro" id="articleIntro"></p>
+                    </div>
+
+                    <div class="article-image">
+                        <img id="articleImage"
+                            src="img/futebol.jpg"
+                            alt=""
+                            fetchpriority="high">
+                    </div>
+
+                    <div class="article-body" id="articleBody"></div>
+
+                    <div class="article-disclaimer">
+                        <strong>AVISO:</strong>
+                        Esta página faz parte de um projeto demonstrativo.
+                        Os textos são ilustrativos e não representam notícias
+                        jornalísticas ou acontecimentos confirmados.
+                    </div>
+
+                    <a href="index.html#news" class="article-back-bottom">
+                        ← VOLTAR PARA O PORTAL
+                    </a>
+
+                </article>
+
+            </div>
+
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-content">
+
+                <a href="index.html#home" class="footer-brand">
+                    PORTAL DE ESPORTES<span>.</span>
+                </a>
+
+                <p>
+                    Projeto demonstrativo desenvolvido por
+                    <strong>AW TECHNOLOGY</strong>.
+                </p>
+
+                <div class="footer-bottom">
+                    <span>© <span id="currentYear">2026</span> Portal de Esportes.</span>
+                    <a href="index.html#home">VOLTAR AO TOPO ↑</a>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js" defer></script>
+    <script src="noticia.js" defer></script>
+
+</body>
+</html>
