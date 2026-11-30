@@ -1,0 +1,7 @@
+
+# Pastas de backup locais
+backup-*/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
