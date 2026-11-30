@@ -14,7 +14,8 @@ Desenvolvido por **AW TECHNOLOGY**.
 
 ## 📸 Prévia do projeto
 
-![Prévia do Portal de Esportes](portal%20de%20esportes%20aw.png)
+<img width="1348" height="768" alt="image" src="https://github.com/user-attachments/assets/9d2a04c7-0bf6-4600-9d93-6bb566ca0ee5" />
+
 
 ## ✨ Funcionalidades
 
