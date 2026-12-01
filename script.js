@@ -203,3 +203,42 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+
+// CARREGAMENTO SOB DEMANDA DOS VIDEOS
+document.addEventListener('DOMContentLoaded', () => {
+    const videoPlayers = document.querySelectorAll('.video-player[data-video-id]');
+
+    videoPlayers.forEach(player => {
+        const button = player.querySelector('.video-play-button');
+
+        if (!button) return;
+
+        button.addEventListener('click', () => {
+            const videoId = player.dataset.videoId;
+
+            const videosPermitidos = [
+                'S78AqV0bca0',
+                'u1mO2PYyMLk',
+                'Ocz_k-voPso'
+            ];
+
+            if (!videosPermitidos.includes(videoId)) return;
+
+            const iframe = document.createElement('iframe');
+
+            iframe.src =
+                `https://www.youtube-nocookie.com/embed/${videoId}` +
+                '?autoplay=1&playsinline=1&rel=0&origin=https://portal-de-esportes.vercel.app';
+
+            iframe.title = button.getAttribute('aria-label') || 'Vídeo esportivo';
+            iframe.loading = 'eager';
+            iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+            iframe.allow =
+                'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            iframe.allowFullscreen = true;
+
+            player.replaceChildren(iframe);
+        }, { once: true });
+    });
+});
