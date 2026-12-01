@@ -235,7 +235,7 @@ document.addEventListener('DOMContentLoaded', () => {
             iframe.loading = 'eager';
             iframe.referrerPolicy = 'strict-origin-when-cross-origin';
             iframe.allow =
-                'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+           'autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
             iframe.allowFullscreen = true;
 
             player.replaceChildren(iframe);

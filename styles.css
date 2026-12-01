@@ -2680,6 +2680,7 @@ img {
 .video-container {
     min-width: 0;
     overflow: hidden;
+    aspect-ratio: auto;
     border: 1px solid rgba(255, 255, 255, 0.09);
     border-radius: 8px;
     background: var(--bg-primary);
@@ -2731,12 +2732,7 @@ img {
     transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.video-play-button span::before {
-    content: "\25B6";
-    font-size: 25px;
-    line-height: 1;
-    margin-left: 4px;
-}
+
 
 .video-play-button:hover,
 .video-play-button:focus-visible {
